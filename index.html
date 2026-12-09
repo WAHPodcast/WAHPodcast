@@ -66,13 +66,14 @@
     </head>
 
     <body>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+         <a class="skip-link" href="#main-content">Skip to main content</a>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Main navigation">
             <div class="container">
-                <a class="navbar-brand" href="#!">West African History Pod</a>
+                <a class="navbar-brand" href="index.html">West African History Pod</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="seasonOne.html" id="seasonDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Seasons</a>
                             <ul class="dropdown-menu" aria-labelledby="seasonDropdown">
@@ -83,29 +84,33 @@
                         <li class="nav-item"><a class="nav-link" href="sources.html">Supporting Materials</a></li>
                         <li class="nav-item"><a class="nav-link" href="partners.html">Partners</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                    
                     </ul>
                 </div>
             </div>
         </nav>
         <!-- Header - set the background image for the header in the line below-->
-<header class="py-3">
-    <img
-        src="images/WAHPod-Logo-Green.jpg"
-        alt="West African History Pod"
-        class="img-fluid d-block mx-auto"
-        style="width: 50%;">
-    <div class="text-center py-2">
-        <h1 class="text-black fs-1 fw-bolder">West African History Pod</h1>
-<h2 class="text-center">Stories that Matter</h2>
-<h3 class="text-center"><i>Bringing Back the Story in History</i></h3>
-    </div>
-</header>
+        <header class="py-3">
+            <!-- alt is empty because the h1 right below already says the podcast name;
+                 a screen reader would otherwise announce it twice -->
+            <img
+                src="images/WAHPod-Logo-Green.jpg"
+                alt=""
+                class="img-fluid d-block mx-auto"
+                style="width: 50%;">
+            <div class="text-center py-2">
+                <h1 class="text-black fs-1 fw-bolder">West African History Pod</h1>
+                <p class="text-center tagline">Stories that Matter</p>
+                <p class="text-center tagline-sub">Bringing Back the Story in History</p>
+            </div>
+        </header>
+           <main id="main-content" tabindex="-1">
+            <section aria-labelledby="about-heading">
+                <h2 id="about-heading" class="visually-hidden">About the podcast</h2>
+                <p class="my-text">This is the website for the West African History Pod (WAH-Pod). The podcast centers African voices, African archives, and African intellectual traditions while confronting colonial violence, gendered power, resistance, and historical memory. WAH-Pod brings academic scholarship into the public sphere through compelling storytelling grounded in primary sources, oral histories, and cutting-edge historical analysis.</p>
 
-    <p class="my-text">This is the website for the West African History Pod (WAH-Pod). The podcast centers African voices, African archives, and African intellectual traditions while confronting colonial violence, gendered power, resistance, and historical memory. WAH-Pod brings academic scholarship into the public sphere through compelling storytelling grounded in primary sources, oral histories, and cutting-edge historical analysis.</p>
-
-    <p class="my-text">Information on individual episodes is available on the page for each season. New seasons will have new pages a they are released. Season One will be released over the autumn and winter of 2026-27.</p>
-
+                <p class="my-text">Information on individual episodes is available on the page for each season. New seasons will have new pages as they are released. Season One will be released over the autumn and winter of 2026-27.</p>
+            </section>
+            
 <h2 class="text-center">Season 1 Teasers</h2>
 <h3 class="text-center">Episode 1: The Women's War</h3>
 <iframe class="podcast-player" title="West African History Pod Teaser" allowtransparency="true" height="150" width="75%" style="border: none; min-width: min(100%, 430px); height:150px;" scrolling="no" data-name="pb-iframe-player" src="https://www.podbean.com/player-v2/?i=sjkey-1bb81e5-pb&from=pb6admin&share=1&download=1&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=episode_page&btn-skin=7" loading="lazy"></iframe>
