@@ -1,15 +1,73 @@
 <!DOCTYPE html>
 <html>
-    <head>
+ <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>West African History Pod</title>
         <link href="../css/styles.css" rel="stylesheet" />
         <style>
+            /* Skip link: hidden until a keyboard user tabs to it */
+            .skip-link {
+                position: absolute;
+                left: 1rem;
+                top: -100px;
+                z-index: 2000;
+                padding: 0.75rem 1rem;
+                background: #fff;
+                color: #000;
+                font-weight: 700;
+                border: 3px solid #000;
+                text-decoration: underline;
+            }
+            .skip-link:focus {
+                top: 1rem;
+            }
 
+            a:focus-visible,
+            button:focus-visible,
+            iframe:focus-visible {
+                outline: 3px solid #ffbf47;
+                outline-offset: 3px;
+            }
+
+            .tagline {
+                font-size: 1.75rem;
+                font-weight: 500;
+                margin-bottom: 0.25rem;
+            }
+            .tagline-sub {
+                font-size: 1.4rem;
+                font-style: italic;
+            }
+
+            .host-heading {
+                border-bottom: 2px solid currentColor;
+                display: inline-block;
+            }
+
+            .platform-list {
+                list-style: none;
+                padding-left: 0;
+            }
+
+            .player-spacing {
+                margin-bottom: 1.5rem;
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                *, *::before, *::after {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                    scroll-behavior: auto !important;
+                }
+            }
         </style>
     </head>
 
     <body>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+         <a class="skip-link" href="#main-content">Skip to main content</a>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Main navigation">
             <div class="container">
                 <a class="navbar-brand" href="../index.html">West African History Pod</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
@@ -44,11 +102,15 @@
 <h3 class="text-center"><i>Bringing Back the Story in History</i></h3>
     </div>
 </header>
+
 <hr class="section-divider">
-<h3 class="text-center"><i>The Day the Soldiers Came for Fela</i></h3>
-<h4 class="text-center">Supporting Materials</h4>
+ <main id="main-content" tabindex="-1">
+<article aria-labelledby="ep4-heading" class="block-spacing">
+    <h3 id="ep4-heading" class="text-center"><i>The Day the Soldiers Came for Fela</i></h3>
+    <h4 id="sup-heading" class="text-center">Supporting Materials</h4>
 <br>
-<h3 class="my-text"><b>A Short History</b></h3>
+<section aria-labelledby="hist-heading">
+<h3 id="hist-heading" class="h2 my-text"><span class="ruled-heading"><b>A Short History</b></span></h3>
 <p class="my-text">The territories that would become present-day Nigeria were brought together under British colonial rule in 1914. Following decades of colonial administration, Nigeria gained independence in 1960, but the new state remained deeply divided along cultural, ethnic and regional lines. In 1966, a military coup and subsequent counter-coup brought an end to civilian government. The escalating political and ethnic tensions culminated in the Biafran War (1967–70). In its aftermath, successive military governments consolidated their authority through repression, censorship, and the suppression of political opposition. </p>
 <p class="my-text">It was against this backdrop of inequality, corruption and authoritarian rule that Fela Aníkúlápó-Kútì emerged as one of the country's most outspoken critics of the state. His musical and political outlook had evolved considerably over the preceding decade. Having studied music in London in the late 1950s, he subsequently absorbed a wide range of cultural and political influences from across the global Black diaspora. Encounters with Black radical thinkers and movements, particularly during his time in the United States, helped shape his thinking on colonialism, racial identity and political power. By the 1970s, his music had become a powerful vehicle for popular dissent, combining infectious rhythms with biting social commentary and uncompromising political criticism.</p>
 <p class="my-text">At the center of this growing movement was Kalakuta Republic, Fela's communal compound and creative base in Lagos. It became both a sanctuary for his followers and a focal point for opposition to the military government. Here, Fela developed his distinctive Afrobeat sound, crafting outspoken and accessible songs, often delivered in Nigerian Pidgin English, alongside extended, politically charged performances. His music gave voice to widespread public frustration, challenging official narratives and encouraging audiences to question the authority of the state. </p>
@@ -58,7 +120,9 @@
 <p class="my-text">Ultimately, the state could destroy Kalakuta Republic, but it could not destroy the movement Fela had helped inspire. His music continues to resonate across Africa and around the world, its uncompromising messages about power, inequality, corruption and freedom remaining as relevant as ever.</p>
 
 <br>
-<h3 class="my-text"><b>Going Deeper</b>: Find these topics in the transcript</h3>
+</section>
+<section aria-labelledby="deeper-heading">
+<h3 id="deeper-heading" class="h2 my-text"><span class="ruled-heading"><b>Going Deeper</b>: Find these topics in the transcript</span></h3>
 <p class="my-text"><u>Nigerian Pidgin</u>: [Timestamp:] Nigerian Pidgin is an English-lexifier contact language that developed through interactions among speakers of different languages, particularly in contexts of trade, colonialism, and urban life. It incorporates vocabulary and linguistic features from English and Nigerian languages and became an important means of communication across ethnic and linguistic boundaries. Fela Kuti frequently used Nigerian Pidgin in his songs to reach wider audiences, particularly ordinary Nigerians, while challenging the linguistic elitism associated with colonial education and political power.</p>
 <p class="my-text"><u>Rock and Roll Hall of Fame</u>: [Timestamp:] In 2026, Fela Aníkúlápó-Kuti was selected for induction into the Rock and Roll Hall of Fame, becoming the first African solo artist to receive this distinction. Honored in the Early Influence category, his recognition acknowledges his pioneering role in developing Afrobeat and his enduring influence on popular music, political expression, and musicians around the world.</p>
 <p class="my-text"><u>The Afrika Shrine</u>: [Timestamp:] The Afrika Shrine was more than a performance venue; it was a cultural and political gathering place where Fela Kuti used music to challenge government corruption, military dictatorship, and social injustice. Fela began calling his Lagos performance venue the Shrine in 1971, initially at the Afro-Spot in Yaba. It subsequently relocated, including to the Empire Hotel in Mushin, which was attacked and burned by security forces in 1977. Today, the New Afrika Shrine, associated with Femi and Yeni Kuti, continues this legacy as a center for Afrobeat, cultural expression, and political consciousness.  </p>
@@ -68,16 +132,20 @@
 <p class="my-text"><u>Dodan Barracks</u>: [Timestamp:] Located in Lagos, Dodan Barracks served as the seat of Nigeria's military government during much of the period of military rule between 1966 and 1991. It symbolized the political and military authority that Fela Kuti repeatedly challenged. Following his mother's death in 1978, Fela and his supporters carried her coffin to Dodan Barracks in a dramatic protest against the military government, holding the state responsible for the violence that ultimately claimed her life.</p>
 
 <br>
-<h3 class="my-text"><b>In the Classroom</b></h3>
-<h4 class="my-text">Engaging the Episode</h4>
+</section>
+<section aria-labelledby="classroom-heading">
+<h3 id="classroom-heading" class="h2 my-text"><span class="ruled-heading"><b>In the Classroom</b></span></h3>
+<section aria-labelledby="engaging-heading">
+<h4 id="engaging-heading" class="my-text">Engaging the Episode</h4>
 <li class="my-text">&#8226; Suggested audience: High school students (grades 9–12), adaptable for introductory college courses</li>
 <li class="my-text">&#8226; Lesson Objective: By the end of the lesson, students will be able to explain how Fela Aníkúlápó-Kútì used music as a form of political expression and resistance to authoritarian rule in Nigeria. Drawing on historical context and examples from his music, students will analyze the relationship between music, political power and social movements, and evaluate how artistic expression can challenge government authority and inspire collective action.</li>
 <li class="my-text">&#8226; Relevant Common core teaching strands: <a href="https://www.thecorestandards.org/ELA-Literacy/RH/11-12/2/">CCSS.ELA-LITERACY.RH.11-12.2</a>; <a href="https://www.thecorestandards.org/ELA-Literacy/RH/11-12/3/">CCSS.ELA-LITERACY.RH.11-12.3</a>; <a href="https://www.thecorestandards.org/ELA-Literacy/RH/11-12/6/"> CCSS.ELA-LITERACY.RH.11-12.6</a>; <a href="https://www.thecorestandards.org/ELA-Literacy/RH/11-12/8/"> CCSS.ELA-LITERACY.RH.11-12.8</a></li>
 <li class="my-text">&#8226; <b>Relevant Undergraduate-level Course Themes</b>: African nationhood; African music and performance; the making of the African state; Black Consciousness; Pan-Africanism; African Diaspora</li>
 <li class="my-text">&#8226; <b>Relevant Undergraduate-level Course Descriptions</b>: World History since 1500; Introduction to African History; Music of the 20th Century; Music of Africa; Urban Politics; African Politics; Introduction to African History, Culture and Society</li>
 
+</section>
 <br>
-<h4 class="my-text">Key concepts</h4>
+<h4 id="key-heading" class="my-text">Key concepts</h4>
         <li class="my-text">&#8226; <b>Authoritarianism:</b> A system of government in which political power is concentrated in the hands of a leader or small ruling group, often maintained through repression, censorship, restrictions on civil liberties, and the suppression of political opposition.</li>
         <li class="my-text">&#8226; <b>Afrobeat:</b> A musical genre pioneered in Nigeria during the late 1960s and 1970s, most notably by Fela Kuti and drummer Tony Allen. Afrobeat blends West African musical traditions, particularly highlife and Yoruba rhythms, with jazz, funk, and soul. Characterized by complex rhythms, extended instrumental arrangements, and politically charged lyrics, it became a powerful vehicle for social criticism and political resistance. </li>
         <li class="my-text">&#8226; <b>Coup d'état:</b> A French term meaning “stroke of state,” referring to the sudden and unlawful seizure of political power, typically by military officers or a small group within the government, often through force or the threat of force.</li>
@@ -88,7 +156,7 @@
         <li class="my-text">&#8226; <b>Kalakuta Republic:</b> he communal compound established by Fela Kuti in Lagos, Nigeria, which served as his residence, creative center, and a symbol of resistance to military rule. Its destruction by Nigerian soldiers in 1977 became a defining episode in Fela's confrontation with the state. </li>
 
 <br>
-<h4 class="my-text"><u>Exploring the History</u></h4>
+<h4 id="explore-heading" class="my-text"><u>Exploring the History</u></h4>
         <li class="my-text">&#8226; <b>Listen</b>: Listen to the podcast episode, paying attention to the central events, individuals, and themes.</li>
         <li class="my-text">&#8226; <b>Observe</b>: Examine the accompanying images. What do they reveal about the people, places, and events explored in the episode?</li>
         <li class="my-text">&#8226; <b>Discuss</b>: Explore the central themes, historical events, and perspectives presented in the episode. What questions or ideas emerge from the discussion?</li>
@@ -96,7 +164,7 @@
         <li class="my-text">&#8226; <b>Reflect</b>: How has this episode deepened or challenged your understanding of African history? What questions remain unanswered?</li>
 
 <br>        
-<h4 class="my-text"><u>Questions for further exploration</u></h4>
+<h4 id="questions-heading" class="my-text"><u>Questions for further exploration</u></h4>
     <li class="my-text"><b>1.</b> How did Fela Kútì’s political consciousness evolve over time, and how did these changes influence the music he created and the messages he sought to communicate? </li>
     <li class="my-text"><b>2.</b> How did Kútì use the distinctive features of Afrobeat—including extended compositions, repetition, rhythm, and language—to communicate political messages and reach diverse audiences? </li>
     <li class="my-text"><b>3.</b> Kútì is frequently described as a countercultural figure. In what ways did his music, lifestyle, and political activism challenge established social and political conventions in Nigeria? </li>
@@ -108,7 +176,9 @@
     <li class="my-text"><b>9.</b> Can music change society even when it fails to change the government? Drawing on Fela Kútì’s life and legacy, explain your answer. </li>
 
 <br>
-<h3 class="my-text"><b>Images</b></h3>
+</section>
+<section aria-labelledby="images-heading">
+<h3 id="images-heading" class="my-text"><b>Images</b></h3>
 <div class="image-profile">
     <img src="../images/KutiPortrait.jpg" alt="" class="img-fluid d-block mx-auto" style="width: 30%;">
     <div class="image-profile-text">
@@ -174,7 +244,9 @@
 </div>
 
 <br>
-<h3 class="my-text"><b>Read More</b></h3>
+</section>
+<section aria-labelledby="readmore-heading">
+<h3 id="readmore-heading" class="my-text"><b>Read More</b></h3>
     <p class="my-text">Afolayan, Adeshina and Toyin Falola. <i>Fela Anikulapo-Kútì: Afrobeat, Rebellion, and Philosophy</i>. Bloomsbury Academic, 2022.</p>
 
     <p class="my-text">Barrett, Lindsay. "Fela Kuti: Chronicle of A Life Foretold." <i>The Wire</i> no. 169. March 1998.</p>
@@ -189,6 +261,10 @@
 
 
 <br>
+
+</section>
+</article>
+</main>
 <footer class="py-2 bg-dark">
     <div class="container"><p class="m-0 text-center small text-white">Copyright &copy; West African History Pod 2025</p></div>
 
