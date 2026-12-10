@@ -1,10 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>West African History Pod</title>
         <link href="../css/styles.css" rel="stylesheet" />
         <style>
+/* Skip link: hidden until a keyboard user tabs to it */
+            .skip-link {
+                position: absolute;
+                left: 1rem;
+                top: -100px;
+                z-index: 2000;
+                padding: 0.75rem 1rem;
+                background: #fff;
+                color: #000;
+                font-weight: 700;
+                border: 3px solid #000;
+                text-decoration: underline;
+            }
+            .skip-link:focus {
+                top: 1rem;
+            }
 
+            /* Clear, high-contrast focus outline for keyboard users */
+            a:focus-visible,
+            button:focus-visible {
+                outline: 3px solid #ffbf47;
+                outline-offset: 3px;
+            }
+
+            /* Taglines that used to be h2/h3 keep their look */
+            .tagline {
+                font-size: 1.75rem;
+                font-weight: 500;
+                margin-bottom: 0.25rem;
+            }
+            .tagline-sub {
+                font-size: 1.4rem;
+                font-style: italic;
+            }
+
+            /* Replaces <u>: underlined text looks like a link */
+            .ruled-heading {
+                border-bottom: 2px solid currentColor;
+                display: inline-block;
+            }
+
+            /* Space between sections (replaces <br>) */
+            .block-spacing {
+                margin-bottom: 2rem;
+            }
+
+            /* Real lists that look like the old hand-typed bullets */
+            .bullet-list {
+                padding-left: 1.5rem;
+            }
+            .bullet-list li {
+                margin-bottom: 0.5rem;
+            }
+
+            /* Respect users who ask for less motion */
+            @media (prefers-reduced-motion: reduce) {
+                *, *::before, *::after {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                    scroll-behavior: auto !important;
+                }
+            }
         </style>
     </head>
     <body>
