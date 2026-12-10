@@ -1,16 +1,80 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>West African History Pod</title>
         <link href="../css/styles.css" rel="stylesheet" />
         <style>
+/* Skip link: hidden until a keyboard user tabs to it */
+            .skip-link {
+                position: absolute;
+                left: 1rem;
+                top: -100px;
+                z-index: 2000;
+                padding: 0.75rem 1rem;
+                background: #fff;
+                color: #000;
+                font-weight: 700;
+                border: 3px solid #000;
+                text-decoration: underline;
+            }
+            .skip-link:focus {
+                top: 1rem;
+            }
 
+            /* Clear, high-contrast focus outline for keyboard users */
+            a:focus-visible,
+            button:focus-visible {
+                outline: 3px solid #ffbf47;
+                outline-offset: 3px;
+            }
+
+            /* Taglines that used to be h2/h3 keep their look */
+            .tagline {
+                font-size: 1.75rem;
+                font-weight: 500;
+                margin-bottom: 0.25rem;
+            }
+            .tagline-sub {
+                font-size: 1.4rem;
+                font-style: italic;
+            }
+
+            /* Replaces <u>: underlined text looks like a link */
+            .ruled-heading {
+                border-bottom: 2px solid currentColor;
+                display: inline-block;
+            }
+
+            /* Space between sections (replaces <br>) */
+            .block-spacing {
+                margin-bottom: 2rem;
+            }
+
+            /* Real lists that look like the old hand-typed bullets */
+            .bullet-list {
+                padding-left: 1.5rem;
+            }
+            .bullet-list li {
+                margin-bottom: 0.5rem;
+            }
+
+            /* Respect users who ask for less motion */
+            @media (prefers-reduced-motion: reduce) {
+                *, *::before, *::after {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                    scroll-behavior: auto !important;
+                }
+            }
         </style>
     </head>
-
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Main navigation">
             <div class="container">
-                <a class="navbar-brand" href="#!">West African History Pod</a>
+                <a class="navbar-brand" href="index.html">West African History Pod</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
                     <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
@@ -18,14 +82,13 @@
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="seasonOne.html" id="seasonDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Seasons</a>
                             <ul class="dropdown-menu" aria-labelledby="seasonDropdown">
-                                <li><a class="dropdown-item" href="seasonOne.html">Season One</a></li>
+                                <li><a class="dropdown-item active" aria-current="page" href="seasonOne.html">Season One</a></li>
                                 <li><a class="dropdown-item" href="seasonTwo.html">Season Two</a></li>
                             </ul>
                         </li>
                         <li class="nav-item"><a class="nav-link" href="sources.html">Supporting Materials</a></li>
                         <li class="nav-item"><a class="nav-link" href="partners.html">Partners</a></li>
                         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                    
                     </ul>
                 </div>
             </div>
